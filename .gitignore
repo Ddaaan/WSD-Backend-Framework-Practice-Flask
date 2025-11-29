@@ -1,0 +1,10 @@
+# Python venv folders
+venv/
+.venv/
+
+# IDE folders
+.idea/
+
+# __pycache__
+__pycache__/
+*.pyc
